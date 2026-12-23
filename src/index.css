@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", system-ui, -apple-system, sans-serif;
+  --font-display: "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-accent: #c2a4ff;
+  --color-ink: #eae5ec;
+  --color-canvas: #0b080c;
+  --color-surface: #120e16;
+}
+
+@layer base {
+  html {
+    background-color: #0b080c;
+    color: #eae5ec;
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: #0b080c;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    transition: color 0.25s ease;
+  }
+}
+
+/* Soft studio film grain overlay */
+.grain-overlay {
+  background-image: radial-gradient(rgba(194, 164, 255, 0.08) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Hide scrollbars cleanly for horizontal showcase */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Atmospheric all-edge portrait fade into #0b080c */
+.studio-portrait-mask {
+  mask-image:
+    radial-gradient(ellipse 68% 76% at 50% 45%, #000 50%, rgba(0, 0, 0, 0.7) 72%, transparent 98%);
+  -webkit-mask-image:
+    radial-gradient(ellipse 68% 76% at 50% 45%, #000 50%, rgba(0, 0, 0, 0.7) 72%, transparent 98%);
+}

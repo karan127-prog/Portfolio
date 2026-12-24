@@ -39,7 +39,7 @@ export default function Preloader({ onComplete }) {
           initial={{ clipPath: 'inset(0% 0% 0% 0%)' }}
           exit={{ clipPath: 'inset(0% 0% 100% 0%)' }}
           transition={{ duration: 0.72, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 z-[100] bg-[#0b080c] flex flex-col items-center justify-center overflow-hidden"
+          className="fixed inset-0 z-[100] bg-[#020204] flex flex-col items-center justify-center overflow-hidden"
         >
           {/* Ambient glow */}
           <div
@@ -71,7 +71,7 @@ export default function Preloader({ onComplete }) {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.4 }}
-              className="flex items-center gap-3 px-6 py-2.5 rounded-full border border-[#c2a4ff]/35 bg-[#120e16]/80 backdrop-blur-md"
+              className="flex items-center gap-3 px-6 py-2.5 rounded-full border border-[#c084fc]/35 bg-[#090610]/85 backdrop-blur-md"
             >
               <span className="w-2 h-2 rounded-full bg-[#c2a4ff] animate-pulse" />
               <span className="font-mono text-xs tracking-[0.26em] uppercase text-[#eae5ec]">

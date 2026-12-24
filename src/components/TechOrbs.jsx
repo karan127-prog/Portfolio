@@ -1,10 +1,15 @@
 import { useEffect, useRef } from 'react';
-import { techOrbs } from '../data/portfolio';
+import { projects, techOrbs } from '../data/portfolio';
 import { SplitChars } from './SplitReveal';
 
-export default function TechOrbs() {
+export default function TechOrbs({ onSelectSkill }) {
   const canvasRef = useRef(null);
   const containerRef = useRef(null);
+  const onSelectRef = useRef(onSelectSkill);
+
+  useEffect(() => {
+    onSelectRef.current = onSelectSkill;
+  }, [onSelectSkill]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -18,6 +23,7 @@ export default function TechOrbs() {
     let width = 0;
     let height = 0;
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let hoveredName = null;
 
     const mouse = { x: -9999, y: -9999, active: false };
 
@@ -26,6 +32,13 @@ export default function TechOrbs() {
       if (size === 'lg') return 58 * scale;
       if (size === 'md') return 48 * scale;
       return 40 * scale;
+    };
+
+    const hasMatchingProject = (skill) => {
+      const lower = skill.toLowerCase();
+      return projects.some((p) =>
+        p.tech.some((t) => t.toLowerCase().includes(lower) || lower.includes(t.toLowerCase()))
+      );
     };
 
     let balls = [];
@@ -48,6 +61,7 @@ export default function TechOrbs() {
         return {
           name: orb.name,
           accent: orb.accent,
+          filterable: hasMatchingProject(orb.name),
           r,
           x: width / 2 + Math.cos(angle) * spread + (Math.random() - 0.5) * 40,
           y: height / 2 + Math.sin(angle) * spread * 0.7 + (Math.random() - 0.5) * 40,
@@ -64,16 +78,35 @@ export default function TechOrbs() {
       mouse.x = e.clientX - rect.left;
       mouse.y = e.clientY - rect.top;
       mouse.active = true;
+
+      let found = null;
+      for (const b of balls) {
+        if (Math.hypot(b.x - mouse.x, b.y - mouse.y) <= b.r) {
+          found = b.name;
+          break;
+        }
+      }
+      hoveredName = found;
     };
 
     const handleLeave = () => {
       mouse.active = false;
+      hoveredName = null;
     };
 
     const handleClick = (e) => {
       const rect = canvas.getBoundingClientRect();
       const cx = e.clientX - rect.left;
       const cy = e.clientY - rect.top;
+
+      // Check direct click on any skill orb first
+      const hit = balls.find((b) => Math.hypot(b.x - cx, b.y - cy) <= b.r);
+      if (hit && hit.filterable && onSelectRef.current) {
+        onSelectRef.current(hit.name);
+        return;
+      }
+
+      // Otherwise burst/scatter nearby orbs
       balls.forEach((b) => {
         const dx = b.x - cx;
         const dy = b.y - cy;
@@ -92,35 +125,29 @@ export default function TechOrbs() {
       const cx = width / 2;
       const cy = height / 2;
 
-      // Physics step
       for (let i = 0; i < balls.length; i++) {
         const b = balls[i];
-
-        // Gentle central orbital gravity
         b.vx += (cx - b.x) * 0.00055;
         b.vy += (cy - b.y) * 0.00075;
 
-        // Cursor repulsion field
         if (mouse.active) {
           const dx = b.x - mouse.x;
           const dy = b.y - mouse.y;
           const dist = Math.hypot(dx, dy) || 1;
           const minDist = b.r + 75;
-          if (dist < minDist) {
-            const push = ((minDist - dist) / minDist) * 1.15;
+          // Gentle push only when not hovering straight on top of the orb to click it
+          if (dist < minDist && dist > b.r * 0.9) {
+            const push = ((minDist - dist) / minDist) * 0.95;
             b.vx += (dx / dist) * push;
             b.vy += (dy / dist) * push;
           }
         }
 
-        // Subtle damping & max velocity clamp
         b.vx *= 0.985;
         b.vy *= 0.985;
-
         b.x += b.vx;
         b.y += b.vy;
 
-        // Bounce cleanly off container edges
         const pad = 10;
         if (b.x - b.r < pad) {
           b.x = pad + b.r;
@@ -138,7 +165,6 @@ export default function TechOrbs() {
         }
       }
 
-      // Elastic orb-to-orb collision resolution
       for (let i = 0; i < balls.length; i++) {
         for (let j = i + 1; j < balls.length; j++) {
           const a = balls[i];
@@ -171,8 +197,8 @@ export default function TechOrbs() {
         }
       }
 
-      // Render glossy 3D-shaded spheres
       for (const b of balls) {
+        const isHovered = hoveredName === b.name;
         const grad = ctx.createRadialGradient(
           b.x - b.r * 0.32,
           b.y - b.r * 0.35,
@@ -182,10 +208,10 @@ export default function TechOrbs() {
           b.r
         );
 
-        if (b.accent) {
-          grad.addColorStop(0, 'rgba(232, 218, 255, 0.38)');
-          grad.addColorStop(0.5, 'rgba(130, 88, 214, 0.28)');
-          grad.addColorStop(1, 'rgba(24, 16, 36, 0.92)');
+        if (b.accent || isHovered) {
+          grad.addColorStop(0, isHovered ? 'rgba(240, 228, 255, 0.55)' : 'rgba(232, 218, 255, 0.38)');
+          grad.addColorStop(0.5, 'rgba(130, 88, 214, 0.32)');
+          grad.addColorStop(1, 'rgba(24, 16, 36, 0.94)');
         } else {
           grad.addColorStop(0, 'rgba(255, 255, 255, 0.16)');
           grad.addColorStop(0.55, 'rgba(42, 33, 56, 0.45)');
@@ -197,18 +223,20 @@ export default function TechOrbs() {
         ctx.fillStyle = grad;
         ctx.fill();
 
-        ctx.lineWidth = 1.2;
-        ctx.strokeStyle = b.accent
-          ? 'rgba(194, 164, 255, 0.65)'
-          : 'rgba(234, 229, 236, 0.18)';
+        ctx.lineWidth = isHovered ? 2.2 : 1.2;
+        ctx.strokeStyle =
+          isHovered
+            ? 'rgba(216, 180, 254, 0.95)'
+            : b.accent
+            ? 'rgba(192, 132, 252, 0.65)'
+            : 'rgba(234, 229, 236, 0.18)';
         ctx.stroke();
 
-        // Subtle label
         const fontSize = Math.max(11, Math.round(b.r * 0.27));
         ctx.font = `500 ${fontSize}px Geist, system-ui, sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillStyle = b.accent ? '#f5efff' : '#eae5ec';
+        ctx.fillStyle = b.accent || isHovered ? '#f5efff' : '#eae5ec';
         ctx.fillText(b.name, b.x, b.y);
       }
 
@@ -235,22 +263,22 @@ export default function TechOrbs() {
   return (
     <section
       id="stack"
-      className="relative py-24 lg:py-28 overflow-hidden border-t border-white/[0.06]"
+      className="relative min-h-[100svh] flex items-center py-24 lg:py-28 overflow-hidden border-t border-white/[0.06]"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[360px] rounded-full bg-[#c2a4ff]/[0.1] blur-[120px]"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[360px] rounded-full bg-[#c084fc]/[0.1] blur-[120px]"
       />
 
       <div className="relative w-[92%] max-w-[1280px] mx-auto space-y-6">
         <div className="text-center space-y-2">
-          <p className="font-mono text-xs tracking-[0.28em] uppercase text-[#c2a4ff]">
-            Interactive Physics · Move Cursor or Click
-          </p>
           <h2 className="text-4xl sm:text-6xl lg:text-[4.5rem] font-normal tracking-[0.02em] uppercase text-[#eae5ec] flex items-center justify-center gap-4">
             <SplitChars text="MY" stagger={0.05} />
-            <SplitChars text="TECHSTACK" delay={0.12} stagger={0.04} className="text-[#c2a4ff]" />
+            <SplitChars text="TECHSTACK" delay={0.12} stagger={0.04} className="text-[#c084fc]" />
           </h2>
+          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#f2eff7]/45">
+            Click any skill orb to filter matching projects
+          </p>
         </div>
 
         <div
@@ -261,7 +289,7 @@ export default function TechOrbs() {
             ref={canvasRef}
             data-cursor="hover"
             className="block w-full h-full cursor-pointer"
-            aria-label="Interactive physics cloud of Karan Kumar's technologies: Python, JavaScript, C++, Java, HTML, CSS, SQL, C, Flask, Excel, PowerPoint, Pandas, NumPy, and Git"
+            aria-label="Interactive skill orbs for Karan Kumar's technologies. Click an orb to filter matching projects in My Work."
           />
         </div>
       </div>

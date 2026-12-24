@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#090c12"/>
+  <text x="48" y="54" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">Budget vs Actual Analysis</text>
+  <rect x="48" y="92" width="864" height="408" rx="20" fill="#111522" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g font-family="monospace" font-size="12">
+    <text x="84" y="150" fill="#cbd5e1">RENT</text>
+    <rect x="210" y="136" width="520" height="18" rx="9" fill="#1e293b"/>
+    <rect x="210" y="136" width="440" height="18" rx="9" fill="#7c3aed"/>
+    <text x="876" y="150" text-anchor="end" fill="#e9d5ff">₹8,000 / ₹9,500</text>
+
+    <text x="84" y="218" fill="#cbd5e1">FOOD</text>
+    <rect x="210" y="204" width="520" height="18" rx="9" fill="#1e293b"/>
+    <rect x="210" y="204" width="380" height="18" rx="9" fill="#2dd4bf"/>
+    <text x="876" y="218" text-anchor="end" fill="#5eead4">₹5,400 / ₹7,000</text>
+
+    <text x="84" y="286" fill="#cbd5e1">TRAVEL</text>
+    <rect x="210" y="272" width="520" height="18" rx="9" fill="#1e293b"/>
+    <rect x="210" y="272" width="490" height="18" rx="9" fill="#fbbf24"/>
+    <text x="876" y="286" text-anchor="end" fill="#fde68a">₹3,800 / ₹4,000</text>
+
+    <text x="84" y="354" fill="#cbd5e1">SHOPPING</text>
+    <rect x="210" y="340" width="520" height="18" rx="9" fill="#1e293b"/>
+    <rect x="210" y="340" width="520" height="18" rx="9" fill="#fb7185"/>
+    <text x="876" y="354" text-anchor="end" fill="#fecdd3">₹4,600 / ₹4,000</text>
+
+    <text x="84" y="422" fill="#cbd5e1">UTILITIES</text>
+    <rect x="210" y="408" width="520" height="18" rx="9" fill="#1e293b"/>
+    <rect x="210" y="408" width="260" height="18" rx="9" fill="#60a5fa"/>
+    <text x="876" y="422" text-anchor="end" fill="#bfdbfe">₹1,500 / ₹3,000</text>
+  </g>
+</svg>

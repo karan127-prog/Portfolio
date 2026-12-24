@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#080a10"/>
+  <text x="48" y="54" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">Project Rooms &amp; Collaboration</text>
+  <g font-family="Inter, system-ui, sans-serif">
+    <rect x="48" y="96" width="272" height="190" rx="18" fill="#111322" stroke="#c084fc" stroke-opacity="0.4"/>
+    <text x="74" y="136" fill="#c084fc" font-family="monospace" font-size="11">ROOM #01</text>
+    <text x="74" y="168" fill="#f8fafc" font-size="18" font-weight="700">DSA Study Group</text>
+    <text x="74" y="196" fill="#94a3b8" font-size="12">C++ &amp; Python problem solving</text>
+    <rect x="74" y="226" width="110" height="32" rx="16" fill="#a855f7" fill-opacity="0.22"/>
+    <text x="129" y="246" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="11">6 ACTIVE</text>
+
+    <rect x="344" y="96" width="272" height="190" rx="18" fill="#111322" stroke="#60a5fa" stroke-opacity="0.35"/>
+    <text x="370" y="136" fill="#93c5fd" font-family="monospace" font-size="11">ROOM #02</text>
+    <text x="370" y="168" fill="#f8fafc" font-size="18" font-weight="700">Hackathon Web App</text>
+    <text x="370" y="196" fill="#94a3b8" font-size="12">HTML, CSS &amp; JavaScript sprint</text>
+    <rect x="370" y="226" width="110" height="32" rx="16" fill="#3b82f6" fill-opacity="0.22"/>
+    <text x="425" y="246" text-anchor="middle" fill="#bfdbfe" font-family="monospace" font-size="11">4 ACTIVE</text>
+
+    <rect x="640" y="96" width="272" height="190" rx="18" fill="#111322" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="666" y="136" fill="#6ee7b7" font-family="monospace" font-size="11">ROOM #03</text>
+    <text x="666" y="168" fill="#f8fafc" font-size="18" font-weight="700">SQL Mini Project</text>
+    <text x="666" y="196" fill="#94a3b8" font-size="12">Schema review &amp; live queries</text>
+    <rect x="666" y="226" width="110" height="32" rx="16" fill="#10b981" fill-opacity="0.2"/>
+    <text x="721" y="246" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="11">3 ACTIVE</text>
+  </g>
+
+  <rect x="48" y="318" width="864" height="176" rx="18" fill="#0d0f1a" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="78" y="358" fill="#6ee7b7" font-family="monospace" font-size="12">$ docker build -t chat-code-space .</text>
+  <text x="78" y="390" fill="#cbd5e1" font-family="monospace" font-size="12">=&gt; [internal] load build context · done 0.2s</text>
+  <text x="78" y="422" fill="#cbd5e1" font-family="monospace" font-size="12">=&gt; exporting to image · chat-code-space:latest</text>
+  <text x="78" y="454" fill="#c084fc" font-family="monospace" font-size="12">✓ Deployed at chatting-and-coding-website-1.onrender.com</text>
+</svg>

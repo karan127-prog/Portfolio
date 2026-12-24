@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#F3F7FA"/>
+  <text x="48" y="54" fill="#344454" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">Budget Planner &amp; Calendar</text>
+  <text x="48" y="74" fill="#8799A8" font-family="Inter, system-ui, sans-serif" font-size="12">Live warning thresholds · Recurring bills · Savings milestones</text>
+
+  <!-- Left: Category Budgets -->
+  <rect x="48" y="102" width="446" height="398" rx="18" fill="#FFFFFF" stroke="#E1EAF0"/>
+  <text x="76" y="138" fill="#344454" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700">Monthly Category Limits</text>
+
+  <g font-family="Inter, system-ui, sans-serif">
+    <text x="76" y="182" fill="#344454" font-size="13" font-weight="600">Food &amp; Groceries</text>
+    <text x="466" y="182" text-anchor="end" fill="#689475" font-size="12" font-weight="600">58% · On Track</text>
+    <rect x="76" y="194" width="390" height="12" rx="6" fill="#E6EFF6"/>
+    <rect x="76" y="194" width="226" height="12" rx="6" fill="#8EAD98"/>
+
+    <text x="76" y="250" fill="#344454" font-size="13" font-weight="600">Transportation</text>
+    <text x="466" y="250" text-anchor="end" fill="#B89042" font-size="12" font-weight="600">81% · Approaching</text>
+    <rect x="76" y="262" width="390" height="12" rx="6" fill="#E6EFF6"/>
+    <rect x="76" y="262" width="316" height="12" rx="6" fill="#D6B77A"/>
+
+    <text x="76" y="318" fill="#344454" font-size="13" font-weight="600">Shopping</text>
+    <text x="466" y="318" text-anchor="end" fill="#C47474" font-size="12" font-weight="600">106% · Exceeded</text>
+    <rect x="76" y="330" width="390" height="12" rx="6" fill="#E6EFF6"/>
+    <rect x="76" y="330" width="390" height="12" rx="6" fill="#D59A9A"/>
+
+    <text x="76" y="386" fill="#344454" font-size="13" font-weight="600">Education &amp; Books</text>
+    <text x="466" y="386" text-anchor="end" fill="#689475" font-size="12" font-weight="600">42% · Healthy</text>
+    <rect x="76" y="398" width="390" height="12" rx="6" fill="#E6EFF6"/>
+    <rect x="76" y="398" width="164" height="12" rx="6" fill="#789BB8"/>
+
+    <rect x="76" y="438" width="390" height="38" rx="10" fill="#F3F7FA" stroke="#E1EAF0"/>
+    <text x="271" y="462" text-anchor="middle" fill="#344454" font-size="12" font-weight="600">Export Branded PDF Statement (ReportLab)</text>
+  </g>
+
+  <!-- Right: Financial Calendar -->
+  <rect x="520" y="102" width="392" height="398" rx="18" fill="#FFFFFF" stroke="#E1EAF0"/>
+  <text x="548" y="138" fill="#344454" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700">December 2026</text>
+  <text x="884" y="138" text-anchor="end" fill="#789BB8" font-family="monospace" font-size="11">CASH FLOW</text>
+  <g fill="#8799A8" font-family="monospace" font-size="10" text-anchor="middle">
+    <text x="572" y="174">MON</text><text x="624" y="174">TUE</text><text x="676" y="174">WED</text>
+    <text x="728" y="174">THU</text><text x="780" y="174">FRI</text><text x="832" y="174">SAT</text><text x="878" y="174">SUN</text>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="11" text-anchor="middle">
+    <rect x="548" y="190" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="571" y="212" fill="#344454">1</text><text x="571" y="227" fill="#689475" font-size="9">+₹45k</text>
+    <rect x="600" y="190" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="623" y="212" fill="#344454">2</text><text x="623" y="227" fill="#C47474" font-size="9">-₹820</text>
+    <rect x="652" y="190" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="675" y="212" fill="#344454">3</text>
+    <rect x="704" y="190" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="727" y="212" fill="#344454">4</text><text x="727" y="227" fill="#C47474" font-size="9">-₹1.5k</text>
+    <rect x="756" y="190" width="46" height="46" rx="8" fill="#E6EFF6" stroke="#789BB8"/><text x="779" y="212" fill="#344454" font-weight="700">5</text><text x="779" y="227" fill="#B89042" font-size="9">Bill</text>
+    <rect x="808" y="190" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="831" y="212" fill="#344454">6</text>
+    <rect x="860" y="190" width="38" height="46" rx="8" fill="#F3F7FA"/><text x="879" y="212" fill="#344454">7</text>
+
+    <rect x="548" y="246" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="571" y="268" fill="#344454">8</text>
+    <rect x="600" y="246" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="623" y="268" fill="#344454">9</text>
+    <rect x="652" y="246" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="675" y="268" fill="#344454">10</text><text x="675" y="283" fill="#689475" font-size="9">+₹8k</text>
+    <rect x="704" y="246" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="727" y="268" fill="#344454">11</text>
+    <rect x="756" y="246" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="779" y="268" fill="#344454">12</text><text x="779" y="283" fill="#C47474" font-size="9">-₹450</text>
+    <rect x="808" y="246" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="831" y="268" fill="#344454">13</text>
+    <rect x="860" y="246" width="38" height="46" rx="8" fill="#F3F7FA"/><text x="879" y="268" fill="#344454">14</text>
+
+    <rect x="548" y="302" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="571" y="324" fill="#344454">15</text><text x="571" y="339" fill="#C47474" font-size="9">-₹8k</text>
+    <rect x="600" y="302" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="623" y="324" fill="#344454">16</text>
+    <rect x="652" y="302" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="675" y="324" fill="#344454">17</text>
+    <rect x="704" y="302" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="727" y="324" fill="#344454">18</text>
+    <rect x="756" y="302" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="779" y="324" fill="#344454">19</text>
+    <rect x="808" y="302" width="46" height="46" rx="8" fill="#F3F7FA"/><text x="831" y="324" fill="#344454">20</text>
+    <rect x="860" y="302" width="38" height="46" rx="8" fill="#F3F7FA"/><text x="879" y="324" fill="#344454">21</text>
+  </g>
+  <rect x="548" y="376" width="336" height="98" rx="14" fill="#E6EFF6"/>
+  <text x="572" y="408" fill="#344454" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Emergency Fund Goal</text>
+  <text x="860" y="408" text-anchor="end" fill="#789BB8" font-family="monospace" font-size="12" font-weight="700">74%</text>
+  <rect x="572" y="424" width="288" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="572" y="424" width="213" height="10" rx="5" fill="#789BB8"/>
+  <text x="572" y="456" fill="#63788A" font-family="monospace" font-size="11">₹74,000 saved of ₹1,00,000 target</text>
+</svg>

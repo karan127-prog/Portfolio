@@ -8,7 +8,10 @@ export default function Capabilities() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section id="capabilities" className="relative py-24 lg:py-32">
+    <section
+      id="capabilities"
+      className="relative min-h-[100svh] flex items-center py-24 lg:py-28 border-t border-white/[0.06]"
+    >
       <div className="w-[92%] max-w-[1280px] mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         <div className="lg:col-span-5 space-y-5">
           <p className="font-mono text-xs tracking-[0.28em] uppercase text-[#c2a4ff]">
@@ -45,10 +48,10 @@ export default function Capabilities() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className={`relative border rounded-sm transition-colors duration-300 ${
+                className={`relative border rounded-sm backdrop-blur-sm transition-colors duration-300 ${
                   isOpen
-                    ? 'border-[#c2a4ff]/45 bg-[#120e16]/90'
-                    : 'border-dashed border-white/[0.16] bg-[#0e0b12]/60 hover:border-[#c2a4ff]/35'
+                    ? 'border-[#c084fc]/45 bg-[#0a0612]/80'
+                    : 'border-dashed border-white/[0.16] bg-[#06040b]/60 hover:border-[#c084fc]/35'
                 }`}
               >
                 {/* Crisp architectural corner ticks */}

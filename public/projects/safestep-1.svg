@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090d16"/>
+      <stop offset="1" stop-color="#140d21"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.2" r="0.6">
+      <stop stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.82" cy="0.65" r="0.55">
+      <stop stop-color="#ef4444" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#glow1)"/>
+  <rect width="960" height="540" fill="url(#glow2)"/>
+  <!-- Top App Bar -->
+  <rect x="44" y="34" width="872" height="58" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+  <circle cx="80" cy="63" r="14" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.6"/>
+  <path d="M80 55l6 2.5v4.5c0 3.7-2.6 6.8-6 7.8-3.4-1-6-4.1-6-7.8v-4.5L80 55z" stroke="#6ee7b7" stroke-width="1.8" fill="none"/>
+  <text x="106" y="68" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">SafeStep</text>
+  <text x="192" y="68" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="13">Commute Safety Guardian</text>
+  <rect x="748" y="48" width="146" height="30" rx="15" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.45"/>
+  <circle cx="766" cy="63" r="4" fill="#34d399"/>
+  <text x="780" y="67" fill="#6ee7b7" font-family="monospace" font-size="12" font-weight="600">GUARD ACTIVE</text>
+
+  <!-- Left Card: Fake Incoming Call Simulator -->
+  <rect x="44" y="122" width="420" height="378" rx="22" fill="#0f172a" fill-opacity="0.88" stroke="#c084fc" stroke-opacity="0.32"/>
+  <text x="76" y="158" fill="#c084fc" font-family="monospace" font-size="11" letter-spacing="2">DISCREET ESCAPE · FAKE CALL</text>
+  <circle cx="254" cy="240" r="46" fill="#6d28d9" fill-opacity="0.3" stroke="#c084fc" stroke-opacity="0.65" stroke-width="2"/>
+  <circle cx="254" cy="240" r="58" stroke="#c084fc" stroke-opacity="0.2" stroke-dasharray="5 6"/>
+  <circle cx="254" cy="228" r="14" fill="#e9d5ff"/>
+  <path d="M228 265c4-14 14-20 26-20s22 6 26 20" stroke="#e9d5ff" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <text x="254" y="324" text-anchor="middle" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">Inspector Sharma</text>
+  <text x="254" y="348" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">Incoming Police Dispatch · 00:08</text>
+  <rect x="86" y="368" width="336" height="44" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="254" y="394" text-anchor="middle" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="12" font-style="italic">"I have your live location on police dispatch."</text>
+  <rect x="94" y="432" width="144" height="44" rx="22" fill="#ef4444" fill-opacity="0.9"/>
+  <text x="166" y="459" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Decline</text>
+  <rect x="270" y="432" width="144" height="44" rx="22" fill="#10b981" fill-opacity="0.92"/>
+  <text x="342" y="459" text-anchor="middle" fill="#052e16" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Answer Call</text>
+
+  <!-- Right Top Card: Emergency Panic SOS -->
+  <rect x="494" y="122" width="422" height="222" rx="22" fill="#1c0d16" fill-opacity="0.9" stroke="#f87171" stroke-opacity="0.38"/>
+  <text x="526" y="158" fill="#fca5a5" font-family="monospace" font-size="11" letter-spacing="2">EMERGENCY DISPATCH</text>
+  <circle cx="622" cy="248" r="62" fill="#ef4444" fill-opacity="0.22" stroke="#f87171" stroke-opacity="0.5"/>
+  <circle cx="622" cy="248" r="46" fill="#dc2626"/>
+  <text x="622" y="256" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="800">SOS</text>
+  <text x="710" y="218" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600">Panic Siren + Strobe</text>
+  <text x="710" y="242" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="12">700–1500Hz Web Audio siren</text>
+  <text x="710" y="262" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="12">Visual strobe deterrence</text>
+  <rect x="710" y="280" width="174" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#fca5a5" stroke-opacity="0.35"/>
+  <text x="797" y="302" text-anchor="middle" fill="#fecaca" font-family="monospace" font-size="11" font-weight="600">SHARE LIVE GPS</text>
+
+  <!-- Right Bottom Card: Speed Dial Helplines -->
+  <rect x="494" y="368" width="422" height="132" rx="22" fill="#0f172a" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="526" y="400" fill="#94a3b8" font-family="monospace" font-size="11" letter-spacing="2">1-TAP HELPLINE SPEED DIALS</text>
+  <rect x="524" y="418" width="84" height="58" rx="12" fill="#1e293b" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="566" y="446" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="700">112</text>
+  <text x="566" y="464" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="10">Emergency</text>
+  <rect x="619" y="418" width="84" height="58" rx="12" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.4"/>
+  <text x="661" y="446" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="700">1091</text>
+  <text x="661" y="464" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="10">Women</text>
+  <rect x="714" y="418" width="84" height="58" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-opacity="0.4"/>
+  <text x="756" y="446" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="700">100</text>
+  <text x="756" y="464" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="10">Police</text>
+  <rect x="809" y="418" width="84" height="58" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.4"/>
+  <text x="851" y="446" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="700">108</text>
+  <text x="851" y="464" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="10">Ambulance</text>
+</svg>

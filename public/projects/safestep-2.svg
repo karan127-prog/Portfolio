@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#080c14"/>
+  <circle cx="760" cy="180" r="240" fill="#10b981" fill-opacity="0.1"/>
+  <circle cx="200" cy="400" r="220" fill="#7c3aed" fill-opacity="0.12"/>
+  <rect x="44" y="34" width="872" height="54" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="72" y="67" fill="#6ee7b7" font-family="monospace" font-size="13" font-weight="600">SAFESTEP · COMMUTE JOURNEY TRACKER</text>
+  <text x="888" y="67" text-anchor="end" fill="#cbd5e1" font-family="monospace" font-size="12">GPS READY · ±6m</text>
+
+  <!-- Left Vehicle Logger -->
+  <rect x="44" y="114" width="440" height="386" rx="20" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="74" y="152" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="700">Active Ride Details</text>
+  <text x="74" y="188" fill="#94a3b8" font-family="monospace" font-size="11">VEHICLE REGISTRATION</text>
+  <rect x="74" y="200" width="380" height="46" rx="10" fill="#1e293b" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="94" y="229" fill="#f8fafc" font-family="monospace" font-size="16" font-weight="700">HR 36 AB 4821</text>
+  <text x="74" y="276" fill="#94a3b8" font-family="monospace" font-size="11">ROUTE</text>
+  <rect x="74" y="288" width="380" height="46" rx="10" fill="#1e293b" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="94" y="316" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="14">Raffles Campus, Neemrana → Rewari</text>
+  <rect x="74" y="358" width="380" height="50" rx="12" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="264" y="388" text-anchor="middle" fill="#6ee7b7" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600">Share Status on WhatsApp</text>
+  <rect x="74" y="422" width="380" height="50" rx="12" fill="#c084fc" fill-opacity="0.16" stroke="#c084fc" stroke-opacity="0.45"/>
+  <text x="264" y="452" text-anchor="middle" fill="#e9d5ff" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600">✓ I Arrived Safely</text>
+
+  <!-- Right Map / Countdown Preview -->
+  <rect x="512" y="114" width="404" height="386" rx="20" fill="#0d1322" stroke="#34d399" stroke-opacity="0.28"/>
+  <!-- Stylized grid roads -->
+  <g stroke="#334155" stroke-opacity="0.55" stroke-width="1.2">
+    <line x1="512" y1="190" x2="916" y2="190"/>
+    <line x1="512" y1="270" x2="916" y2="270"/>
+    <line x1="512" y1="350" x2="916" y2="350"/>
+    <line x1="610" y1="114" x2="610" y2="500"/>
+    <line x1="720" y1="114" x2="720" y2="500"/>
+    <line x1="825" y1="114" x2="825" y2="500"/>
+  </g>
+  <path d="M580 390 C640 310, 720 290, 825 180" stroke="#34d399" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <circle cx="580" cy="390" r="9" fill="#34d399"/>
+  <circle cx="825" cy="180" r="18" fill="#c084fc" fill-opacity="0.25"/>
+  <circle cx="825" cy="180" r="8" fill="#c084fc"/>
+  <rect x="542" y="408" width="344" height="66" rx="14" fill="#020617" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="564" y="435" fill="#94a3b8" font-family="monospace" font-size="11">SAFETY CHECK-IN TIMER</text>
+  <text x="564" y="459" fill="#f8fafc" font-family="monospace" font-size="22" font-weight="700">18:42</text>
+  <text x="862" y="449" text-anchor="end" fill="#6ee7b7" font-family="monospace" font-size="12">PIN SHARED ●</text>
+</svg>

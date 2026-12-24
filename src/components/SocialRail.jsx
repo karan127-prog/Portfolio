@@ -74,14 +74,6 @@ export default function SocialRail() {
       <a
         href="#about"
         aria-label="Scroll to About section"
-        onClick={(e) => {
-          e.preventDefault();
-          if (window.innerWidth >= 1024) {
-            window.dispatchEvent(new CustomEvent('hero-stage', { detail: 'about' }));
-          } else {
-            document.getElementById('about-mobile')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        }}
         className={`hidden lg:flex fixed right-6 xl:right-8 bottom-10 z-40 flex-col items-center gap-2 text-[#eae5ec]/55 hover:text-[#c2a4ff] transition-all duration-300 ${
           hideScrollHint ? 'opacity-0 pointer-events-none translate-y-2' : 'opacity-100'
         }`}

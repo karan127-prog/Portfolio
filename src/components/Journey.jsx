@@ -5,7 +5,7 @@ export default function Journey() {
   return (
     <section
       id="journey"
-      className="relative py-24 lg:py-32 border-t border-white/[0.06]"
+      className="relative min-h-[100svh] flex items-center py-24 lg:py-28 border-t border-white/[0.06]"
     >
       <div className="w-[92%] max-w-[1160px] mx-auto space-y-16">
         <motion.div
@@ -53,7 +53,7 @@ export default function Journey() {
                 </div>
 
                 <div className="md:col-span-2 flex md:flex-col items-center gap-3 md:gap-2">
-                  <span className="hidden md:flex w-3.5 h-3.5 rounded-full bg-[#c2a4ff] shadow-[0_0_20px_rgba(194,164,255,0.9)] ring-4 ring-[#0b080c]" />
+                  <span className="hidden md:flex w-3.5 h-3.5 rounded-full bg-[#c084fc] shadow-[0_0_20px_rgba(168,85,247,0.95)] ring-4 ring-[#020204]" />
                   <span className="text-2xl sm:text-3xl font-light tracking-[-0.02em] text-[#eae5ec]/80 font-mono">
                     {item.year}
                   </span>

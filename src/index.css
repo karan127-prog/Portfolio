@@ -4,22 +4,22 @@
   --font-sans: "Geist", system-ui, -apple-system, sans-serif;
   --font-display: "Geist", system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
-  --color-accent: #c2a4ff;
-  --color-ink: #eae5ec;
-  --color-canvas: #0b080c;
-  --color-surface: #120e16;
+  --color-accent: #c084fc;
+  --color-ink: #f2eff7;
+  --color-canvas: #020204;
+  --color-surface: #0a0710;
 }
 
 @layer base {
   html {
-    background-color: #0b080c;
-    color: #eae5ec;
+    background-color: #020204;
+    color: #f2eff7;
     font-family: var(--font-sans);
-    scroll-padding-top: 5.5rem;
+    scroll-behavior: smooth;
   }
 
   body {
-    background-color: #0b080c;
+    background-color: #020204;
     overflow-x: clip;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -51,4 +51,50 @@
     radial-gradient(ellipse 68% 76% at 50% 45%, #000 50%, rgba(0, 0, 0, 0.7) 72%, transparent 98%);
   -webkit-mask-image:
     radial-gradient(ellipse 68% 76% at 50% 45%, #000 50%, rgba(0, 0, 0, 0.7) 72%, transparent 98%);
+}
+
+/* Crisp printable white resume stylesheet when saving PDF from ResumeModal */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .resume-print-overlay,
+  .resume-print-overlay * {
+    visibility: visible !important;
+  }
+  .resume-print-overlay {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    backdrop-filter: none !important;
+  }
+  .resume-print-sheet {
+    max-width: none !important;
+    max-height: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .resume-heading {
+    color: #0f172a !important;
+  }
+  .resume-body {
+    color: #334155 !important;
+  }
+  .resume-muted {
+    color: #64748b !important;
+  }
+  .resume-accent {
+    color: #6d28d9 !important;
+  }
+  .resume-divider {
+    border-color: #cbd5e1 !important;
+  }
+  .resume-box {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+  }
 }

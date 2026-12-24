@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0b0d14"/>
+  <circle cx="780" cy="120" r="220" fill="#7c3aed" fill-opacity="0.16"/>
+  <circle cx="180" cy="440" r="200" fill="#14b8a6" fill-opacity="0.12"/>
+  <text x="48" y="54" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">HomeFi Web</text>
+  <text x="190" y="54" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14">Personal Finance &amp; Budget Analyzer</text>
+  <rect x="760" y="34" width="152" height="32" rx="16" fill="#a855f7" fill-opacity="0.2" stroke="#c084fc" stroke-opacity="0.45"/>
+  <text x="836" y="54" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="11">FLASK WEB APP</text>
+
+  <!-- Trend Line Chart Card -->
+  <rect x="48" y="96" width="580" height="404" rx="20" fill="#111522" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="78" y="136" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Monthly Spending Trend</text>
+  <text x="598" y="136" text-anchor="end" fill="#2dd4bf" font-family="monospace" font-size="12">SAVINGS: 34.2%</text>
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="78" y1="200" x2="598" y2="200"/>
+    <line x1="78" y1="270" x2="598" y2="270"/>
+    <line x1="78" y1="340" x2="598" y2="340"/>
+    <line x1="78" y1="410" x2="598" y2="410"/>
+  </g>
+  <path d="M78 360 L165 320 L252 342 L338 265 L425 288 L512 225 L598 242 L598 440 L78 440 Z" fill="#c084fc" fill-opacity="0.14"/>
+  <polyline points="78,360 165,320 252,342 338,265 425,288 512,225 598,242" stroke="#c084fc" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+  <polyline points="78,402 165,388 252,395 338,370 425,358 512,342 598,326" stroke="#2dd4bf" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+  <g fill="#e9d5ff">
+    <circle cx="78" cy="360" r="5"/><circle cx="165" cy="320" r="5"/><circle cx="252" cy="342" r="5"/>
+    <circle cx="338" cy="265" r="5"/><circle cx="425" cy="288" r="5"/><circle cx="512" cy="225" r="5"/><circle cx="598" cy="242" r="5"/>
+  </g>
+  <text x="78" y="472" fill="#94a3b8" font-family="monospace" font-size="11">● Expenses   -- Predicted Savings</text>
+
+  <!-- Right Side Cards -->
+  <rect x="652" y="96" width="260" height="190" rx="20" fill="#111522" stroke="#2dd4bf" stroke-opacity="0.3"/>
+  <text x="678" y="132" fill="#5eead4" font-family="monospace" font-size="11" letter-spacing="1.5">NEXT MONTH FORECAST</text>
+  <text x="678" y="182" fill="#f8fafc" font-family="monospace" font-size="32" font-weight="700">₹33,138</text>
+  <text x="678" y="212" fill="#fbbf24" font-family="monospace" font-size="12">↑ +₹1,021 / month trend</text>
+  <rect x="678" y="236" width="208" height="8" rx="4" fill="#1e293b"/>
+  <rect x="678" y="236" width="142" height="8" rx="4" fill="#2dd4bf"/>
+
+  <rect x="652" y="308" width="260" height="192" rx="20" fill="#111522" stroke="#c084fc" stroke-opacity="0.3"/>
+  <text x="678" y="344" fill="#c084fc" font-family="monospace" font-size="11" letter-spacing="1.5">SMART TIPS</text>
+  <text x="678" y="380" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="12">• Trim dining out by 15% to</text>
+  <text x="688" y="398" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="12">save ₹2,100 monthly.</text>
+  <text x="678" y="434" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="12">• Subscriptions grew 12% in</text>
+  <text x="688" y="452" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="12">the last 60 days.</text>
+</svg>

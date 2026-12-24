@@ -336,13 +336,13 @@ export default function HeroAboutStage({ ready = true }) {
 
             <div className="pt-4 grid grid-cols-3 gap-4 sm:gap-6 border-t border-white/[0.1]">
               <div>
-                <p className="text-2xl sm:text-3xl xl:text-4xl font-semibold text-[#f2eff7]">06</p>
+                <p className="text-2xl sm:text-3xl xl:text-4xl font-semibold text-[#f2eff7]">07</p>
                 <p className="mt-1 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.14em] text-[#c084fc]/90">
                   Projects
                 </p>
               </div>
               <div>
-                <p className="text-2xl sm:text-3xl xl:text-4xl font-semibold text-[#f2eff7]">04</p>
+                <p className="text-2xl sm:text-3xl xl:text-4xl font-semibold text-[#f2eff7]">05</p>
                 <p className="mt-1 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.14em] text-[#c084fc]/90">
                   Live Sites
                 </p>

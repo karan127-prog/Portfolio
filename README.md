@@ -8,7 +8,7 @@ Personal portfolio website for **Karan Kumar**, B.Tech Computer Science student 
 - **One-scroll Hero ↔ About transition** — Centered portrait glides smoothly to the left side to reveal the About Me section on scroll
 - **Interactive UI** — Shutter preloader, character-split headings, roll hover links, magnetic buttons, custom cursor ring, and expandable capability panels
 - **Full-site section indicator** — Right-edge interactive dots covering all 7 sections with hover labels
-- **Projects (`MY WORK`)** — Clean 3-column filterable grid showcasing 6 public GitHub projects, including live links for SafeStep, FINORA, HomeFi Web, and Chat & Code Space
+- **Projects (`MY WORK`)** — Clean 3-column filterable grid showcasing 7 public GitHub projects, including live links for NEURON AI, SafeStep, FINORA, HomeFi Web, and Chat & Code Space
 - **Interactive Tech Stack** — HTML5 `<canvas>` physics simulation featuring Python, C, C++, Java, JavaScript, HTML, CSS, SQL, Flask, Excel, PowerPoint, Pandas, NumPy, and Git
 
 ## Local Development

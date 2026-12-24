@@ -30,10 +30,10 @@ export const capabilities = [
   {
     index: '01',
     title: 'DEVELOP',
-    subtitle: 'Web & Backend Software',
+    subtitle: 'Web, AI & Backend Software',
     description:
-      'Building clean, responsive web applications and backend APIs—from Flask and SQL finance dashboards to interactive HTML, CSS, and JavaScript interfaces.',
-    tools: ['Python', 'Flask', 'JavaScript', 'HTML', 'CSS', 'SQL'],
+      'Building clean, responsive web applications, AI workspaces, and backend APIs—from FastAPI and Flask dashboards to interactive HTML, CSS, and JavaScript interfaces.',
+    tools: ['Python', 'FastAPI', 'Flask', 'JavaScript', 'HTML', 'CSS', 'SQL'],
   },
   {
     index: '02',
@@ -64,11 +64,11 @@ export const journey = [
   },
   {
     year: '2026',
-    role: 'Full-Stack Finance Platforms',
-    place: 'FINORA & HomeFi',
-    tag: 'Personal Projects',
+    role: 'AI & Full-Stack Finance Platforms',
+    place: 'NEURON AI, FINORA & HomeFi',
+    tag: 'Deployed Live',
     summary:
-      'Built FINORA (multi-user Flask + SQL SaaS with INR KPI dashboards, budgets, and PDF exports), HomeFi Web, and the HomeFi Python CLI with linear-regression forecasting.',
+      'Built NEURON AI (FastAPI personal AI workspace with multi-format document reading & swappable Gemini/Ollama brains), FINORA (Flask + SQL finance SaaS), and HomeFi Web & CLI.',
   },
   {
     year: '2026',
@@ -82,8 +82,31 @@ export const journey = [
 
 export const projects = [
   {
-    id: 'safestep',
+    id: 'neuron-ai',
     index: '01',
+    title: 'NEURON AI',
+    category: 'AI Workspace · FastAPI',
+    year: '2026',
+    icon: 'cpu',
+    accent: 'from-[#221a35] via-[#13111c] to-[#0a0a0e]',
+    description:
+      'Personal AI assistant web app built with Python + FastAPI featuring user login/sign-up, accurate grounded Q&A with file citations, multi-format document & image reading, and swappable AI brains.',
+    highlights: [
+      'Reads Images, PDFs (with Gemini vision fallback for scanned PDFs), Word (.docx), Excel/CSV (exact Python-computed stats), and Text/Code files',
+      'Swappable AI brains: Google Gemini, 100% offline Ollama privacy mode, and OpenAI-compatible APIs (NVIDIA NIM, OpenRouter, Groq)',
+      'Drag-and-drop file workspace with user authentication and grounded file citations',
+    ],
+    images: [
+      { src: '/projects/neuron-ai-1.svg', caption: 'Grounded AI Chat Workspace with Exact Python Spreadsheet Stats' },
+      { src: '/projects/neuron-ai-2.svg', caption: 'Swappable AI Brains (Gemini / Ollama / OpenAI-Style) & File Engine' },
+    ],
+    tech: ['Python', 'FastAPI', 'JavaScript', 'HTML', 'CSS', 'Gemini API', 'Ollama'],
+    github: 'https://github.com/karan127-prog/NEURON-AI',
+    live: 'https://neuron-ai-5c2w.onrender.com/',
+  },
+  {
+    id: 'safestep',
+    index: '02',
     title: 'SafeStep',
     category: 'Safety · Live Web App',
     year: '2026',
@@ -106,7 +129,7 @@ export const projects = [
   },
   {
     id: 'finora',
-    index: '02',
+    index: '03',
     title: 'FINORA',
     category: 'Full-Stack · SaaS',
     year: '2026',
@@ -129,7 +152,7 @@ export const projects = [
   },
   {
     id: 'homefi-web',
-    index: '03',
+    index: '04',
     title: 'HomeFi Web',
     category: 'Web App · Analytics',
     year: '2026',
@@ -152,7 +175,7 @@ export const projects = [
   },
   {
     id: 'chat-code',
-    index: '04',
+    index: '05',
     title: 'Chat & Code Space',
     category: 'Collaboration · Web',
     year: '2026',
@@ -175,7 +198,7 @@ export const projects = [
   },
   {
     id: 'homefi-cli',
-    index: '05',
+    index: '06',
     title: 'HomeFi CLI',
     category: 'Python · Data Science',
     year: '2026',
@@ -198,7 +221,7 @@ export const projects = [
   },
   {
     id: 'date-time-app',
-    index: '06',
+    index: '07',
     title: 'Date & Time App',
     category: 'Flask · Micro-App',
     year: '2026',
@@ -231,6 +254,7 @@ export const techOrbs = [
   { name: 'SQL', size: 'lg', delay: 0.6, accent: true },
   { name: 'C', size: 'sm', delay: 1.5, accent: false },
   { name: 'Flask', size: 'md', delay: 0.2, accent: true },
+  { name: 'FastAPI', size: 'md', delay: 0.85, accent: true },
   { name: 'Excel', size: 'md', delay: 0.7, accent: false },
   { name: 'PowerPoint', size: 'md', delay: 1.3, accent: false },
   { name: 'Pandas', size: 'sm', delay: 0.5, accent: false },

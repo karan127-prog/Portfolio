@@ -9,6 +9,7 @@ import {
   Check,
   Clock,
   Code2,
+  Cpu,
   Link2,
   Shield,
   Terminal,
@@ -19,6 +20,7 @@ import { GitHubIcon } from './SocialIcons';
 import Magnetic from './Magnetic';
 
 const iconMap = {
+  cpu: Cpu,
   shield: Shield,
   wallet: Wallet,
   chart: BarChart3,

@@ -11,6 +11,7 @@ import {
   BarChart3,
   Clock,
   Code2,
+  Cpu,
   Shield,
   Terminal,
   Wallet,
@@ -23,6 +24,7 @@ import Magnetic from './Magnetic';
 import ProjectModal from './ProjectModal';
 
 const iconMap = {
+  cpu: Cpu,
   shield: Shield,
   wallet: Wallet,
   chart: BarChart3,

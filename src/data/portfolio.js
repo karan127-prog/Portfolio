@@ -12,8 +12,8 @@ export const profile = {
   degree: 'B.Tech in Computer Science',
   graduationYear: '2029',
   email: 'karank55509@gmail.com',
-  // Paste your live Render URL here once deployed (e.g. 'https://karan-kumar-portfolio.onrender.com')
-  siteUrl: '',
+  // Live deployed Render URL
+  siteUrl: 'https://portfolio-d8mv.onrender.com/',
   photo: '/karan.jpg',
   aboutHeadline:
     'I am a Computer Science student turning everyday ideas into sharp, functional software and data-driven web experiences.',

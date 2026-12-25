@@ -40,6 +40,14 @@ export default function QRModal({ open, onClose }) {
 
   const handleDownload = async () => {
     try {
+      const normalized = safeUrl.replace(/\/+$/, '');
+      if (normalized === 'https://portfolio-d8mv.onrender.com') {
+        const link = document.createElement('a');
+        link.href = '/karan-portfolio-qr.png';
+        link.download = 'karan-kumar-portfolio-qr.png';
+        link.click();
+        return;
+      }
       const dataUrl = await QRCode.toDataURL(safeUrl, {
         width: 1024,
         margin: 3,

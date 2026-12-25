@@ -618,7 +618,7 @@
   <rect x="444" y="528.5" width="112" height="112" rx="24" fill="#0d0b12" stroke="#c084fc" stroke-opacity="0.65" stroke-width="2.5"/>
   <circle cx="500" cy="584.5" r="46" fill="none" stroke="#c084fc" stroke-opacity="0.48" stroke-width="1.5" stroke-dasharray="2.5 5"/>
   <circle cx="500" cy="584.5" r="35" fill="none" stroke="#f0e8ff" stroke-opacity="0.32" stroke-width="1.3" stroke-dasharray="2 4.5"/>
-  <text x="500" y="593.5" text-anchor="middle" fill="#f7f5fa" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.5">KK<tspan fill="#c084fc">.</tspan></text>
+  <text x="500" y="584.5" text-anchor="middle" dominant-baseline="central" fill="#f7f5fa" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.5">KK<tspan fill="#c084fc">.</tspan></text>
 
   <!-- Bottom Pill Badge (NO website link, NO GitHub link) -->
   <rect x="196" y="1004" width="608" height="68" rx="34" fill="#15131a" stroke="#3a3348" stroke-width="2"/>

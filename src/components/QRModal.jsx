@@ -43,7 +43,7 @@ export default function QRModal({ open, onClose }) {
       const normalized = safeUrl.replace(/\/+$/, '');
       if (normalized === 'https://portfolio-d8mv.onrender.com') {
         const link = document.createElement('a');
-        link.href = '/karan-portfolio-qr.png';
+        link.href = '/karan-portfolio-qr.png?v=3';
         link.download = 'karan-kumar-portfolio-qr.png';
         link.click();
         return;

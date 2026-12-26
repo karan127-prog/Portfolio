@@ -151,7 +151,7 @@ export default function Contact({ onOpenQR }) {
                 rows={3}
                 value={form.message}
                 onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
-                placeholder="Tell me about your project or idea..."
+                placeholder="Say hi or tell me what you're working on..."
                 className="w-full rounded-xl border border-white/[0.1] bg-white/[0.03] px-4 py-2.5 text-sm text-[#f2eff7] placeholder:text-[#f2eff7]/30 focus:outline-none focus:border-[#c084fc]/60 transition-colors resize-none"
               />
             </div>
@@ -184,7 +184,7 @@ export default function Contact({ onOpenQR }) {
               )}
               {status === 'error' && (
                 <span className="text-xs font-mono text-rose-400">
-                  Couldn&apos;t send — try emailing directly.
+                  Couldn&apos;t send. Try emailing me directly.
                 </span>
               )}
             </div>
@@ -298,7 +298,7 @@ export default function Contact({ onOpenQR }) {
                     Scan Portfolio
                   </p>
                   <p className="text-xs text-[#f2eff7]/70 leading-snug group-hover:text-white transition-colors">
-                    Click to enlarge, edit URL &amp; download PNG
+                    Click to open, change URL, or download PNG
                   </p>
                 </div>
               </button>

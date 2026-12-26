@@ -116,13 +116,13 @@ export default function QRModal({ open, onClose }) {
                 <QRCodeCanvas value={safeUrl} size={220} />
               </div>
               <p className="text-xs text-center text-[#f2eff7]/60">
-                Point any phone camera to open your portfolio instantly.
+                Scan this with any phone camera to open the portfolio.
               </p>
             </div>
 
             <div className="space-y-1.5">
               <label htmlFor="qr-url-input" className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#f2eff7]/50">
-                Target URL (paste your Render URL to update)
+                Website link (edit if the URL changes)
               </label>
               <input
                 id="qr-url-input"

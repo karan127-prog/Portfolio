@@ -259,7 +259,7 @@ export default function WorkShowcase({ selectedSkill = null, onClearSkill }) {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-2">
             <p className="font-mono text-xs tracking-[0.28em] uppercase text-[#c084fc]">
-              Selected Projects · Click Any Card
+              My Projects · Click a card for details
             </p>
             <h2 className="text-4xl sm:text-6xl font-semibold tracking-[-0.03em] leading-none text-[#eae5ec] flex items-center gap-3">
               <SplitChars text="MY" stagger={0.05} />

@@ -16,11 +16,11 @@ export default function Journey() {
           className="text-center space-y-3"
         >
           <p className="font-mono text-xs tracking-[0.28em] uppercase text-[#c2a4ff]">
-            Education &amp; Path
+            Background
           </p>
           <h2 className="text-4xl sm:text-5xl lg:text-[3.75rem] font-semibold tracking-[-0.03em] text-[#eae5ec]">
             My Journey{' '}
-            <span className="font-light text-[#c2a4ff]">&amp; Milestones</span>
+            <span className="font-light text-[#c2a4ff]">So Far</span>
           </h2>
         </motion.div>
 

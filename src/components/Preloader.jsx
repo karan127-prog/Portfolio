@@ -75,7 +75,7 @@ export default function Preloader({ onComplete }) {
             >
               <span className="w-2 h-2 rounded-full bg-[#c2a4ff] animate-pulse" />
               <span className="font-mono text-xs tracking-[0.26em] uppercase text-[#eae5ec]">
-                {profile.monogram} — Loading Portfolio
+                {profile.monogram} · Loading
               </span>
             </motion.div>
 

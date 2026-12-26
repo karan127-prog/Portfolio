@@ -209,7 +209,7 @@ export default function ProjectModal({ project, onClose }) {
               {project.highlights && project.highlights.length > 0 && (
                 <div className="space-y-3">
                   <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#c084fc]">
-                    Key Highlights
+                    What it does
                   </p>
                   <ul className="space-y-2.5">
                     {project.highlights.map((item) => (
@@ -227,7 +227,7 @@ export default function ProjectModal({ project, onClose }) {
 
               <div className="space-y-2.5">
                 <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#f2eff7]/45">
-                  Tech Stack
+                  Built with
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {project.tech.map((t) => (

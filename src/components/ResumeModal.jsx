@@ -53,7 +53,7 @@ export default function ResumeModal({ open, onClose }) {
                   Resume Preview
                 </p>
                 <h3 id="resume-modal-title" className="text-base font-semibold text-[#f2eff7]">
-                  {profile.name} — CV
+                  {profile.name} - Resume
                 </h3>
               </div>
 
@@ -107,7 +107,7 @@ export default function ResumeModal({ open, onClose }) {
               {/* Summary */}
               <div className="space-y-2">
                 <h4 className="font-mono text-xs uppercase tracking-[0.2em] text-[#c084fc] resume-accent">
-                  Profile
+                  About
                 </h4>
                 <p className="text-sm leading-relaxed text-[#f2eff7]/78 resume-body">
                   {profile.aboutBody}
@@ -122,7 +122,7 @@ export default function ResumeModal({ open, onClose }) {
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
                   <p className="inline-flex items-center gap-2 text-sm font-semibold resume-heading">
                     <GraduationCap className="w-4 h-4 text-[#c084fc] resume-accent" />
-                    {journey[0].role} — {journey[0].place}
+                    {journey[0].role}, {journey[0].place}
                   </p>
                   <span className="font-mono text-xs text-[#f2eff7]/55 resume-muted">
                     2025 – 2029 (Expected)
@@ -133,7 +133,7 @@ export default function ResumeModal({ open, onClose }) {
               {/* Skills */}
               <div className="space-y-3">
                 <h4 className="font-mono text-xs uppercase tracking-[0.2em] text-[#c084fc] resume-accent">
-                  Skills &amp; Tools
+                  Skills
                 </h4>
                 <div className="grid sm:grid-cols-3 gap-4">
                   {capabilities.map((cap) => (
@@ -155,7 +155,7 @@ export default function ResumeModal({ open, onClose }) {
               {/* Projects */}
               <div className="space-y-4">
                 <h4 className="font-mono text-xs uppercase tracking-[0.2em] text-[#c084fc] resume-accent">
-                  Selected Projects
+                  Projects
                 </h4>
                 <div className="space-y-3.5">
                   {projects.map((p) => (
@@ -167,7 +167,7 @@ export default function ResumeModal({ open, onClose }) {
                         <p className="text-sm font-semibold resume-heading">
                           {p.title}{' '}
                           <span className="font-normal text-xs text-[#f2eff7]/50 resume-muted">
-                            — {p.category}
+                            ({p.category})
                           </span>
                         </p>
                         <span className="font-mono text-[11px] text-[#c084fc] resume-accent">

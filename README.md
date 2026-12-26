@@ -1,15 +1,14 @@
-# Karan Kumar — Personal Portfolio
+# Karan Kumar - Portfolio
 
-Personal portfolio website for **Karan Kumar**, B.Tech Computer Science student at **Raffles University, Neemrana** (Class of 2029), living in **Rewari, Haryana, India**.
+My personal portfolio site. I'm **Karan Kumar**, a B.Tech Computer Science student at **Raffles University, Neemrana** (batch of 2029), living in **Rewari, Haryana, India**.
 
-## Highlights
+## What's Inside
 
-- **Dark studio aesthetic** — Velvet obsidian (`#0b080c`), luminous lavender accent (`#c2a4ff`), and `Geist` typography
-- **One-scroll Hero ↔ About transition** — Centered portrait glides smoothly to the left side to reveal the About Me section on scroll
-- **Interactive UI** — Shutter preloader, character-split headings, roll hover links, magnetic buttons, custom cursor ring, and expandable capability panels
-- **Full-site section indicator** — Right-edge interactive dots covering all 7 sections with hover labels
-- **Projects (`MY WORK`)** — Clean 3-column filterable grid showcasing 7 public GitHub projects, including live links for NEURON AI, SafeStep, FINORA, HomeFi Web, and Chat & Code Space
-- **Interactive Tech Stack** — HTML5 `<canvas>` physics simulation featuring Python, C, C++, Java, JavaScript, HTML, CSS, SQL, Flask, Excel, PowerPoint, Pandas, NumPy, and Git
+- **Deep Galaxy theme:** Dark black background (`#020204`) with a twinkling starfield, soft purple glow, and `Geist` font
+- **Scroll-based intro:** My circular 3D portrait moves from the center to the left side as you scroll from the intro to the About section, and you can stop anywhere in between
+- **Projects section:** A filterable grid of 7 GitHub projects with preview slides and live links for NEURON AI, SafeStep, FINORA, HomeFi Web, and Chat & Code Space
+- **Interactive tech stack:** A clickable canvas of the languages and tools I use (Python, C, C++, Java, JavaScript, HTML, CSS, SQL, Flask, FastAPI, Excel, PowerPoint, Pandas, NumPy, and Git)
+- **Extra bits:** Printable resume preview, message form, live IST clock, and a downloadable QR code card
 
 ## Local Development
 

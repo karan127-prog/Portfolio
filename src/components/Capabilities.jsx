@@ -15,7 +15,7 @@ export default function Capabilities() {
       <div className="w-[92%] max-w-[1280px] mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         <div className="lg:col-span-5 space-y-5">
           <p className="font-mono text-xs tracking-[0.28em] uppercase text-[#c2a4ff]">
-            Capabilities
+            Skills
           </p>
           <h2 className="text-5xl sm:text-6xl xl:text-[4.5rem] font-semibold tracking-[-0.03em] leading-[0.95] text-[#eae5ec] flex flex-col">
             <SplitChars text="WHAT" stagger={0.05} />
@@ -33,8 +33,8 @@ export default function Capabilities() {
             transition={{ duration: 0.55, delay: 0.25 }}
             className="text-sm sm:text-base text-[#eae5ec]/60 max-w-sm leading-relaxed pt-2"
           >
-            Combining core computer science fundamentals with practical web
-            development and clean data reporting.
+            I focus on learning core CS basics while building web apps, Python
+            tools, and clear reports.
           </motion.p>
         </div>
 
@@ -104,7 +104,7 @@ export default function Capabilities() {
                         </p>
                         <div className="pl-7">
                           <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#eae5ec]/40 mb-2.5">
-                            Skillset &amp; Tools
+                            Tools I Use
                           </p>
                           <div className="flex flex-wrap gap-2">
                             {cap.tools.map((tool) => (
